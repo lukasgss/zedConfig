@@ -1,0 +1,63 @@
+{
+		"hover_popover_delay": 200,
+			"unnecessary_code_fade": 0.5,
+				"confirm_quit": true,
+					"minimap": {
+								"max_width_columns": 70,
+										"thumb": "always",
+												"display_in": "active_editor",
+														"show": "auto"
+															},
+																"languages": {
+																			"C": {
+																							"formatter": {
+																												"external": {
+																																		"command": "clang-format",
+																																							"arguments": [
+																																														"--style={BasedOnStyle: Google, BreakBeforeBraces: Allman, IndentWidth: 4, AlignAfterOpenBracket: AlwaysBreak, BinPackArguments: false, SpaceBeforeParens: ControlStatements}"
+																																																			]
+																																																							}
+																																																										}
+																																																												},
+																																																														"TypeScript": {
+																																																																		"code_actions_on_format": {
+																																																																							"source.organizeImports": true
+																																																																										}
+																																																																												},
+																																																																														"TSX": {
+																																																																																		"code_actions_on_format": {
+																																																																																							"source.fixAll.eslint": true
+																																																																																										}
+																																																																																												}
+																																																																																													},
+																																																																																														"format_on_save": "on",
+																																																																																															"always_treat_brackets_as_autoclosed": false,
+																																																																																																"ensure_final_newline_on_save": true,
+																																																																																																	"telemetry": {
+																																																																																																				"diagnostics": false,
+																																																																																																						"metrics": false
+																																																																																																							},
+																																																																																																								"project_panel": {
+																																																																																																											"sticky_scroll": false
+																																																																																																												},
+																																																																																																													"hard_tabs": true,
+																																																																																																														"show_whitespaces": "selection",
+																																																																																																															"icon_theme": "Colored Zed Icons Theme Dark",
+																																																																																																																// "buffer_font_family": "JetBrainsMono Nerd Font",
+																																																																																																																	"buffer_font_features": {
+																																																																																																																				"calt": false
+																																																																																																																					},
+																																																																																																																						"theme": "VSCode Dark Modern",
+																																																																																																																							"vim_mode": true,
+																																																																																																																								"tabs": {
+																																																																																																																											"file_icons": true,
+																																																																																																																													"show_diagnostics": "errors"
+																																																																																																																														},
+																																																																																																																															"diagnostics": {
+																																																																																																																																		"include_warnings": true,
+																																																																																																																																				"inline": {
+																																																																																																																																								"enabled": true
+																																																																																																																																										}
+																																																																																																																																											}
+}
+
